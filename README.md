@@ -134,3 +134,6 @@ App screenshots (images are located at `farmer_buyer_marketplace/lib/asset/image
 </div>
 
 
+## License
+
+No license has been specified.
