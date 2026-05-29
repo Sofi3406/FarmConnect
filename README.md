@@ -134,6 +134,7 @@ App screenshots (images are located at `farmer_buyer_marketplace/lib/asset/image
 </div>
 
 
-## License
-
-No license has been specified.
+Group Members
+Sofiya Yasin UGR/7314/15
+Yasmin Anwal 
+Rumeysa Abdelah
