@@ -2,6 +2,15 @@
 
 FarmConnect is a farmer-to-buyer marketplace with a Flutter client and a Node.js/Express backend. Buyers can browse products, place orders, upload payment receipts, and track delivery status. Farmers can create products, view incoming orders, and see buyer receipts for verification.
 
+## Group Members
+
+| No. | Name              | ID Number    |
+|------|-------------------|-------------|
+| 1 | Sofiya Yasin      | UGR/7314/15 |
+| 2 | Yasmin Anwal      | UGR/7449/15 |
+| 3 | Rumeysa Abdelah   | UGR/6877/15 |
+
+
 ## Repository Structure
 
 ```text
@@ -134,7 +143,3 @@ App screenshots (images are located at `farmer_buyer_marketplace/lib/asset/image
 </div>
 
 
-Group Members
-Sofiya Yasin UGR/7314/15
-Yasmin Anwal 
-Rumeysa Abdelah
