@@ -7,7 +7,7 @@ FarmConnect is a farmer-to-buyer marketplace with a Flutter client and a Node.js
 | No. | Name              | ID Number    |
 |------|-------------------|-------------|
 | 1 | Sofiya Yasin      | UGR/7314/15 |
-| 2 | Yasmin Anwal      | UGR/7449/15 |
+| 2 | Yasmin Anwar      | UGR/7449/15 |
 | 3 | Rumeysa Abdelah   | UGR/6877/15 |
 
 
